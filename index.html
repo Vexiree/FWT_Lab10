@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа №10</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <h1>ThreeSalads</h1>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="card">
+      <h2>Введите текст для анализа</h2>
+      <form action="result.php" method="POST">
+        <label class="form-label" for="data">Текст:</label>
+        <textarea class="text-input" id="data" name="data" placeholder="Вставьте или введите текст"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn">Анализировать</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Email: example@gmail.com | Phone: +7(999)999-99-99</p>
+    <p>2026. My Website. All rights reserved</p>
+  </footer>
+</body>
+
+</html>
